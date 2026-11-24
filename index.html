@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus Dominium · Privacidad</title>
+<style>
+  :root { --fondo: #0d0b14; --caja: #17131f; --tinta: #ece6d8; --suave: #b9b0c9; --oro: #e2b65a; --borde: #3a3350; }
+  :root[data-theme="light"] { --fondo: #f7f4ee; --caja: #ffffff; --tinta: #1d1a24; --suave: #555064; --oro: #8a6418; --borde: #d8d2c6; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --fondo: #f7f4ee; --caja: #ffffff; --tinta: #1d1a24; --suave: #555064; --oro: #8a6418; --borde: #d8d2c6; } }
+  body { margin: 0; background: var(--fondo); color: var(--tinta); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { color: var(--oro); font-size: 30px; margin: 0 0 4px; }
+  h2 { color: var(--oro); font-size: 21px; margin: 32px 0 8px; }
+  p, li { color: var(--tinta); } .suave { color: var(--suave); font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--borde); }
+  th { color: var(--suave); font-weight: 600; }
+  .caja { background: var(--caja); border: 1px solid var(--borde); border-radius: 12px; padding: 14px 18px; margin: 16px 0; }
+  a { color: var(--oro); }
+  nav a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Nexus Dominium</h1>
+  <p class="suave">Política de privacidad · Última actualización: 23 de noviembre de 2026 · <a href="#english">English below</a></p>
+  <nav><a href="#datos">Qué datos</a><a href="#borrar">Borrar tu cuenta</a><a href="#contacto">Contacto</a></nav>
+
+  <h2>Quién es el responsable</h2>
+  <p>Nexus Dominium es un juego de cartas creado por <strong>3D Collectors Team</strong>. Si tienes cualquier pregunta sobre tus datos, escríbenos a <strong>3dcollectorsec@gmail.com</strong>.</p>
+
+  <h2 id="datos">Qué datos guardamos y para qué</h2>
+  <p>El juego no muestra publicidad, no usa herramientas de analítica ni de seguimiento y no vende ni comparte tus datos con nadie para fines comerciales.</p>
+  <table>
+    <tr><th>Dato</th><th>Para qué</th><th>¿Obligatorio?</th></tr>
+    <tr><td>Identificador de cuenta (se crea solo, como invitado)</td><td>Guardar tu colección y tus partidas en el servidor</td><td>Sí, si juegas con conexión</td></tr>
+    <tr><td>Correo electrónico</td><td>Recuperar tu cuenta en otro dispositivo (te enviamos un código)</td><td>No: solo si decides vincularlo</td></tr>
+    <tr><td>Nombre de jugador</td><td>Mostrarlo en la clasificación global</td><td>No: se genera uno al azar</td></tr>
+    <tr><td>Datos de juego: colección, Esencia, sobres, logros, puntos de clasificación y repeticiones de partidas</td><td>Que el juego funcione y evitar trampas (el servidor repite cada partida para comprobarla)</td><td>Sí, si juegas con conexión</td></tr>
+    <tr><td>Dirección IP (técnica)</td><td>Necesaria para conectar con el servidor y, en partidas en línea, con tu rival</td><td>Sí, para jugar en línea</td></tr>
+  </table>
+  <p>Las preferencias del juego (volumen, mazos guardados, progreso del modo historia) se guardan solo en tu dispositivo.</p>
+
+  <h2>Con quién se comparten</h2>
+  <ul>
+    <li><strong>Supabase</strong> (servidores en Estados Unidos): aloja la base de datos y el inicio de sesión. Actúa como encargado del tratamiento.</li>
+    <li><strong>PeerJS</strong> (servidor público de conexión): solo para que dos jugadores se encuentren en las partidas en línea. La partida va directamente entre los dos dispositivos, así que tu rival puede ver tu dirección IP, como en cualquier juego entre dispositivos.</li>
+    <li>Tu <strong>nombre de jugador y tus puntos</strong> son públicos en la clasificación global. Tu correo nunca se muestra a nadie.</li>
+  </ul>
+
+  <h2>Cuánto tiempo</h2>
+  <p>Guardamos tus datos mientras tengas la cuenta. Si la borras, se eliminan de inmediato del servidor.</p>
+
+  <h2 id="borrar">Cómo borrar tu cuenta y tus datos</h2>
+  <div class="caja">
+    <p><strong>Desde el juego:</strong> menú principal → <em>Cuenta</em> → <em>Borrar mi cuenta</em> → escribe BORRAR para confirmar. Se eliminan al momento tu cuenta, tu correo, tu colección, tu Esencia, tus sobres, tus logros, tus partidas y tus puntos.</p>
+    <p><strong>Sin el juego:</strong> escribe a <strong>3dcollectorsec@gmail.com</strong> desde el correo vinculado a tu cuenta con el asunto «Borrar mi cuenta de Nexus Dominium». La borraremos en un plazo máximo de 30 días y te lo confirmaremos.</p>
+  </div>
+
+  <h2>Menores</h2>
+  <p>El juego está pensado para mayores de 13 años. No recogemos a sabiendas datos de menores de esa edad; si crees que un menor nos ha dado su correo, escríbenos y lo borraremos.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir acceder a tus datos, corregirlos, borrarlos o llevártelos, y oponerte a su uso, escribiendo a <strong>3dcollectorsec@gmail.com</strong>. Si vives en la Unión Europea, también puedes reclamar ante tu autoridad de protección de datos.</p>
+
+  <h2 id="contacto">Contacto</h2>
+  <p><strong>3D Collectors Team</strong> · <strong>3dcollectorsec@gmail.com</strong></p>
+
+  <hr style="border-color: var(--borde); margin: 48px 0;">
+  <h1 id="english">Nexus Dominium — Privacy policy</h1>
+  <p class="suave">Last updated: November 23, 2026</p>
+  <p><strong>Controller:</strong> 3D Collectors Team, 3dcollectorsec@gmail.com. No ads, no analytics or tracking, and your data is never sold.</p>
+  <p><strong>Data we store:</strong> an account identifier created automatically (guest); your email address only if you choose to link it (to recover your account with a one-time code); your player name (shown on the global leaderboard); game data (collection, Essence, packs, achievements, ranking points and match replays, used to run the game and prevent cheating); and your IP address, technically required to connect. Settings, saved decks and story progress stay on your device.</p>
+  <p><strong>Shared with:</strong> Supabase (database and sign-in, servers in the United States, as processor) and the public PeerJS server (only to connect two players; online matches are device-to-device, so your opponent can see your IP address). Your player name and points are public on the leaderboard; your email is never shown.</p>
+  <p><strong>Retention:</strong> while your account exists. Deleting it removes your data from the server immediately.</p>
+  <p id="delete"><strong>Delete your account:</strong> in the game, Main menu → <em>Cuenta</em> → <em>Borrar mi cuenta</em> → type BORRAR. Without the game: email 3dcollectorsec@gmail.com from your linked address with the subject “Delete my Nexus Dominium account”; we will delete it within 30 days.</p>
+  <p><strong>Children:</strong> the game is intended for ages 13+. <strong>Your rights:</strong> access, correction, deletion, portability and objection by writing to 3dcollectorsec@gmail.com; EU residents may also complain to their data protection authority.</p>
+</main>
+</body>
+</html>
